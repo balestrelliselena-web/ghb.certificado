@@ -74,11 +74,6 @@ footer a:focus-visible { outline-color: var(--fondo); }
 .canal, .tiendas { display: grid; justify-items: center; gap: 15px; width: 100%; }
 .canal .app { max-width: 245px; }
 .canal + .tiendas { border-top: 1px solid var(--verde); padding-top: 23px; width: min(298px, 100%); }
-[data-compania="sancor"] .marca img, [data-compania="rus"] .marca img {
-  background: var(--fondo);
-  padding: 8px 12px;
-  border-radius: 8px;
-}
 [data-compania="sancor"] header, [data-compania="rus"] header { min-height: 287px; }
 [data-compania="mercantil-andina"] header { min-height: 285px; }
 [data-compania="rivadavia"] header { min-height: 280px; }

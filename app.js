@@ -26,7 +26,7 @@ const companias = {
     telefonos: [["Argentina", "0800 666 6789", "08006666789"], ["Países limítrofes", "54 351 485 8321", "+543514858321"]]
   },
   sancor: {
-    nombre: "Sancor Seguros", logo: "sancor.svg", ancho: 220, alto: 75, vehiculo: true,
+    nombre: "Sancor Seguros", logo: "sancor.svg", ancho: 153, alto: 153, vehiculo: true,
     whatsapp: "https://wa.me/5493493510404",
     iphone: "https://apps.apple.com/ar/app/sancor-seguros/id1247998016",
     android: "https://play.google.com/store/apps/details?hl=es_AR&id=com.sancor.cliente",
@@ -34,7 +34,7 @@ const companias = {
   },
   rus: {
     nombre: "Río Uruguay Seguros", logo: "rus.svg", ancho: 176, alto: 51, vehiculo: true,
-    chatPortal: "https://autogestion.rus.com.ar/",
+    whatsapp: "https://api.whatsapp.com/send/?phone=5493442657777&text&type=phone_number&app_absent=0",
     iphone: "https://apps.apple.com/ar/app/rus-movil/id1135893861",
     android: "https://play.google.com/store/apps/details?hl=es&id=rus.movil",
     telefonos: [["", "0800 444 1441", "08004441441"]]
@@ -61,7 +61,7 @@ function enlaceApp(url, icono, tamano, texto) {
 }
 
 function renderizarFicha(compania, ruta) {
-  const canalChat = compania.whatsapp || compania.chatPortal;
+  const canalChat = compania.whatsapp;
   const chatbot = canalChat
     ? enlaceApp(canalChat, "2d6ee.webp", 46, "Comunicate<br>con el ChatBot")
     : "";
