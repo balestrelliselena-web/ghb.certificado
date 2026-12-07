@@ -50,3 +50,36 @@ footer a:focus-visible { outline-color: var(--fondo); }
 .emergencias ul { display: grid; gap: 9px; }
 .zona { display: block; font-weight: 200; margin-bottom: 4px; }
 .telefono { min-height: 45px; padding: 6px 16px; gap: 10px; background: #007667; }
+
+/* Updated mobile layout from the revised Figma screens. */
+.inicio, .selector {
+  background-repeat: no-repeat;
+  background-position: -119px 458px;
+  background-size: 461px 459px;
+}
+.inicio {
+  background-color: var(--verde);
+  background-image: url("assets/47897.svg");
+  color: var(--fondo);
+}
+.inicio h1 { margin-top: 35px; color: inherit; }
+.inicio .bajada { margin-top: -2px; color: inherit; }
+.inicio .intro { margin-top: 46px; min-height: 141px; }
+.inicio .empezar {
+  margin-top: 35px;
+  background: transparent url("assets/befbf.svg") center / 100% 100% no-repeat;
+  color: var(--verde);
+}
+.selector { background-image: url("assets/11c60.svg"); }
+.canal, .tiendas { display: grid; justify-items: center; gap: 15px; width: 100%; }
+.canal .app { max-width: 245px; }
+.canal + .tiendas { border-top: 1px solid var(--verde); padding-top: 23px; width: min(298px, 100%); }
+[data-compania="sancor"] .marca img, [data-compania="rus"] .marca img {
+  background: var(--fondo);
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+[data-compania="sancor"] header, [data-compania="rus"] header { min-height: 287px; }
+[data-compania="mercantil-andina"] header { min-height: 285px; }
+[data-compania="rivadavia"] header { min-height: 280px; }
+[data-compania="allianz"] header { min-height: 249px; }
